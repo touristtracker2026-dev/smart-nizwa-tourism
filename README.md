@@ -1,0 +1,1 @@
+# smart-nizwa-tourism
